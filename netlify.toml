@@ -1,0 +1,14 @@
+[build]
+  command = ""
+  publish = "frontend/dist"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["netlify/functions/**"]
+
+[dev]
+  command = "npm run dev --prefix frontend"
+  port = 8889
+  targetPort = 5173
+  autoLaunch = false

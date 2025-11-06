@@ -1,0 +1,15 @@
+# Node
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+
+# Build
+frontend/dist/
+.netlify/
+
+# Env
+.env
+.env.*
+!.env.example
